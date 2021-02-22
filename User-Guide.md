@@ -7,9 +7,14 @@
 
 - Make sure Git is also installed.
     - Git [installation guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
 - Google Chrome
     - Download [here](https://www.google.com/chrome/)
+
 ### Clone repository from Github
+
+
+
 To clone the repository on your local machine:
 - Navigate to https://github.com/digitalbazaar/chapi-interop-test-suite
 - Click the Code button and copy the SSH or HTTPS URL
@@ -44,16 +49,13 @@ To clone the repository on your local machine:
       - Certified Mill Test Report (2020-05-07-dhs-cmtr)
           > This demonstrates the issuance and verification of a Certified Mill Test Report
       - More information about the resources and the verifiable credentials for the two scenarios can be found in the `README.md` file.
-    - You may specify which scenarios are run by adding or removing scenarios by their ID `2020-05-07-dhs-prc` or `2020-05-07-dhs-cmtr`. For example, in the following image `2020-05-07-dhs-prc` has been specified.
+    - You may specify which scenarios are run by adding or removing scenarios by their ID `2020-05-07-dhs-prc` or `2020-05-07-dhs-cmtr`. For example, in the following image `2020-05-07-dhs-prc` has been specified. ![](https://github.com/digitalbazaar/chapi-interop-test-suite/blob/add-doc-assets/assets/screenshot-1.png?raw=true)
 
-![](https://github.com/digitalbazaar/chapi-interop-test-suite/blob/add-doc-assets/assets/screenshot-1.png?raw=true)
-
-    - You may also run scenarios for specific vendors. To run tests for specific vendors replace the “all” parameter with an array that contains a list of keys corresponding to the vendors for example
-        - walletVendors: [‘digitalbazaar’]
-        - issuerVendors: [‘transmute’]
-        - verifierVendors: [‘transmute’]
-![](https://github.com/digitalbazaar/chapi-interop-test-suite/blob/add-doc-assets/assets/screenshot-2.png?raw=true)
-    - Then run `npm test` in your terminal.
+  - You may also run scenarios for specific vendors. To run tests for specific vendors replace the “all” parameter with an array that contains a list of keys corresponding to the vendors for example ![](https://github.com/digitalbazaar/chapi-interop-test-suite/blob/add-doc-assets/assets/screenshot-2.png?raw=true)
+      - walletVendors: [‘digitalbazaar’]
+      - issuerVendors: [‘transmute’]
+      - verifierVendors: [‘transmute’] 
+  - Then run `npm test` in your terminal.
 
 # Troubleshooting
 
@@ -77,10 +79,11 @@ If you see a `502 Bad GateWay` error on the browser, it simply means that the se
       - You’ll only need to update the web driver code by adjusting the selectors for components based on your UIs and adding helper functions if necessary.
 
 # Test Report
-- To generate a test report, run `npm run report` in the terminal
-A reports folder will be generated  which contains the generated pages
+- To generate a test report, run `npm run report` in the terminal. A reports folder will be generated  which contains the generated pages.
 ![](https://github.com/digitalbazaar/chapi-interop-test-suite/blob/add-doc-assets/assets/screenshot-7.png?raw=true)
-- Navigate to the `mochawesome-report` folder and open the index.html file in a web browser. This will contain the report summary
+
+- Navigate to the `mochawesome-report` folder and open the index.html file in a web browser. This will contain the report summary.
 ![](https://github.com/digitalbazaar/chapi-interop-test-suite/blob/add-doc-assets/assets/screenshot-8.png?raw=true)
-- Click on a test case scenario to expand the section. This will provide content such as a description as well as the session ID and screenshots
-![](https://github.com/digitalbazaar/chapi-interop-test-suite/blob/add-doc-assets/assets/screenshot-9.png?raw=true)
+
+- Click on a test case scenario to expand the section. This will provide content such as a description as well as the session ID and screenshots.
+![](https://github.com/digitalbazaar/chapi-interop-test-suite/blob/add-doc-assets/assets/screenshot-9.png?raw=true) 
